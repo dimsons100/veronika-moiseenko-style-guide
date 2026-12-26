@@ -20,8 +20,8 @@
 
 Посмотрите на комплект при тёплом боковом свете, похожем на ресторанный. Сделайте фото со вспышкой и без неё. Если серьги и ворот кимоно на снимке сливаются в одно яркое пятно, примерьте маленькие пусеты.
 
-<img src="https://veronikamoiseenko.shop/images/products/kimono-zoloto-maksi-1.jpg" width="360" alt="Золотое кимоно макси в коллекции VERONIKA MOISEENKO">
+<img src="https://veronikamoiseenko.shop/images/products/kimono-zoloto-maksi-1.jpg" width="360" alt="Кимоно блестящее золото (макси)">
 
-[Золотое кимоно макси в коллекции VERONIKA MOISEENKO](https://veronikamoiseenko.shop/products/kimono-zoloto-maksi/?utm_source=github&utm_medium=referral&utm_campaign=style_guide&utm_content=korporativ)
+Пример из коллекции VERONIKA MOISEENKO · [Кимоно блестящее золото (макси)](https://veronikamoiseenko.shop/products/kimono-zoloto-maksi/?utm_source=github&utm_medium=referral&utm_campaign=style_guide&utm_content=korporativ)
 
-[Все советы по стилю](README.md)
+[Другие модели](https://veronikamoiseenko.shop/catalog/kimono/?utm_source=github&utm_medium=referral&utm_campaign=style_guide&utm_content=korporativ) · [Гид на сайте](https://veronikamoiseenko.shop/style-guide.html?utm_source=github&utm_medium=referral&utm_campaign=style_guide&utm_content=korporativ#korporativ) · [Оглавление](README.md)

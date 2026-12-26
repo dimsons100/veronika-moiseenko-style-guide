@@ -20,8 +20,8 @@
 
 К золотым брюкам попробуйте чёрные туфли с вытянутым мысом и простой трикотажный верх. Для ужина летом подойдут босоножки с тонкими ремешками. Если планируете взять сменную обувь, проверьте длину с обеими парами. Брюки, подшитые под высокий каблук, могут волочиться за балетками.
 
-<img src="https://veronikamoiseenko.shop/images/products/bruki-palatso-zoloto-1.jpg" width="360" alt="Золотые брюки палаццо в коллекции VERONIKA MOISEENKO">
+<img src="https://veronikamoiseenko.shop/images/products/bruki-palatso-zoloto-1.jpg" width="360" alt="Брюки палаццо блестящие золотые">
 
-[Золотые брюки палаццо в коллекции VERONIKA MOISEENKO](https://veronikamoiseenko.shop/products/bruki-palatso-zoloto/?utm_source=github&utm_medium=referral&utm_campaign=style_guide&utm_content=palazzo)
+Пример из коллекции VERONIKA MOISEENKO · [Брюки палаццо блестящие золотые](https://veronikamoiseenko.shop/products/bruki-palatso-zoloto/?utm_source=github&utm_medium=referral&utm_campaign=style_guide&utm_content=palazzo)
 
-[Все советы по стилю](README.md)
+[Другие модели](https://veronikamoiseenko.shop/catalog/bruki-palatso/?utm_source=github&utm_medium=referral&utm_campaign=style_guide&utm_content=palazzo) · [Гид на сайте](https://veronikamoiseenko.shop/style-guide.html?utm_source=github&utm_medium=referral&utm_campaign=style_guide&utm_content=palazzo#palazzo) · [Оглавление](README.md)

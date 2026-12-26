@@ -20,8 +20,8 @@
 
 Попробуйте взять сумку за короткие ручки. Если нужны свободные руки, наденьте небольшую сумку через плечо поверх топа и только потом накиньте кимоно. Проверьте, легко ли достать телефон и не оттопыривается ли ткань сбоку.
 
-<img src="https://veronikamoiseenko.shop/images/products/kimono-serebro-maksi-1.jpg" width="360" alt="Серебристое кимоно макси в коллекции VERONIKA MOISEENKO">
+<img src="https://veronikamoiseenko.shop/images/products/kimono-serebro-maksi-1.jpg" width="360" alt="Кимоно блестящее серебро (макси)">
 
-[Серебристое кимоно макси в коллекции VERONIKA MOISEENKO](https://veronikamoiseenko.shop/products/kimono-serebro-maksi/?utm_source=github&utm_medium=referral&utm_campaign=style_guide&utm_content=kimono)
+Пример из коллекции VERONIKA MOISEENKO · [Кимоно блестящее серебро (макси)](https://veronikamoiseenko.shop/products/kimono-serebro-maksi/?utm_source=github&utm_medium=referral&utm_campaign=style_guide&utm_content=kimono)
 
-[Все советы по стилю](README.md)
+[Другие модели](https://veronikamoiseenko.shop/catalog/kimono/?utm_source=github&utm_medium=referral&utm_campaign=style_guide&utm_content=kimono) · [Гид на сайте](https://veronikamoiseenko.shop/style-guide.html?utm_source=github&utm_medium=referral&utm_campaign=style_guide&utm_content=kimono#kimono) · [Оглавление](README.md)
